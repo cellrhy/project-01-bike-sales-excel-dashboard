@@ -50,7 +50,7 @@ The dashboard provides a consolidated view of key performance indicators and all
 
 ## Dashboard Features
 ### 1. Key Performance Indicators (KPIs)
-The dashboard provides four key metrics:
+This dashboard provides four key metrics:
 
 | **Metric** | **Value** |
 |:---|---:|
@@ -61,7 +61,7 @@ The dashboard provides four key metrics:
 
 ### 2. Interactive Filters
 
-The dashboard includes the following interactive filtering options:
+This dashboard includes the following interactive filtering options:
 
 - **Date Timeline**: Filter sales performance across the available years (2011–2016).
 - **Gender**: Compare sales based on customer gender.
@@ -70,7 +70,7 @@ The dashboard includes the following interactive filtering options:
 
 ### 3. Data Visualizations
 
-The dashboard features four major visualizations:
+This dashboard features four major visualizations:
 
 - **Revenue & Gross Profit**: Displays monthly revenue and gross profit trends.
 - **Sales by Country**: Compares sales performance across six countries.
