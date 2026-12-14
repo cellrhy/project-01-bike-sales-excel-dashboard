@@ -46,7 +46,7 @@ The dashboard provides a consolidated view of key performance indicators and all
 
 ## Dashboard Preview
 
-!Bike Sales Dashboard
+![Bike Sales Dashboard](dashboard-preview.png)
 
 ## Dashboard Features
 ### 1. Key Performance Indicators (KPIs)
